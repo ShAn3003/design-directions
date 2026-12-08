@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计方向选择"
+  short_description: "先从菜单挑设计方向，再看预览做最终选择，选定后按它实现"
+  default_prompt: "用 $design-directions 帮我做一个新页面，先让我挑方向，再看预览做选择。"
